@@ -1,0 +1,33 @@
+# =========================
+# Oral Cancer Prediction App
+# Compatible with Python 3.11
+# =========================
+
+# --- Core Server ---
+Flask==2.3.3
+Werkzeug==2.3.7
+flask-cors==4.0.1  # Enables CORS for frontend communication
+
+# --- Machine Learning / Deep Learning ---
+tensorflow==2.20.0
+scikit-learn==1.3.2
+numpy==1.26.4
+scipy==1.11.4
+pandas==2.1.4
+
+# --- Image Handling ---
+opencv-python==4.9.0.80
+Pillow==10.2.0
+
+# --- Visualization (Optional) ---
+matplotlib==3.8.3
+seaborn==0.13.2
+plotly==5.18.0
+missingno==0.5.2
+
+# --- File Uploads & Utilities ---
+python-multipart==0.0.6
+
+# --- TensorFlow Dependencies ---
+protobuf>=5.28.0
+absl-py==2.1.0
