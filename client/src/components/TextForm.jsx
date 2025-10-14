@@ -204,14 +204,14 @@ export default function TextForm({ onResult, onRequestStage }) {
               <strong className="text-[color:var(--text)]">{response.label}</strong>
             </div>
           </div>
-          <div className="rounded-[12px] border border-[color:var(--border)] bg-[color:var(--surface-soft)] px-4 py-3">
+          {/* <div className="rounded-[12px] border border-[color:var(--border)] bg-[color:var(--surface-soft)] px-4 py-3">
             <div className="flex justify-between items-center text-[0.95rem]">
               <span className="text-[color:var(--text)] font-bold]">Probability</span>
               <strong className="text-[color:var(--text)]">
                 {response.probability != null ? response.probability.toFixed(3) : "N/A"}
               </strong>
             </div>
-          </div>
+          </div> */}
           {showStageCTA && (
             <button
               className="bg-[oklch(0.19_0.02_250_/_0.6)] text-[color:var(--text)] border border-[color:var(--border)] px-[18px] py-2 rounded-full w-fit hover:border-[color:var(--accent)]"
