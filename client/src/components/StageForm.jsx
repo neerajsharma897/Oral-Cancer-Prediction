@@ -12,19 +12,20 @@ export default function StageForm({ initial, onBack }) {
     }
     return {
       age: initial.derived.age,
-      gender: initial.derived.gender === 1 ? "Male" : "Female",
-      tobacco_use: initial.derived.tobacco_use ? "Yes" : "No",
-      alcohol_consumption: initial.derived.alcohol_consumption ? "Yes" : "No",
-      hpv_infection: initial.derived.hpv_infection ? "Yes" : "No",
-      betel_quid_use: initial.derived.betel_quid_use ? "Yes" : "No",
-      sun_exposure: initial.derived.sun_exposure ? "Yes" : "No",
-      oral_hygiene: initial.derived.poor_oral_hygiene ? "Yes" : "No",
+      gender: initial.derived.gender,
+      tobacco_use: initial.derived.tobacco_use,
+      alcohol_consumption: initial.derived.alcohol_consumption,
+      hpv_infection: initial.derived.hpv_infection,
+      betel_quid_use: initial.derived.betel_quid_use,
+      sun_exposure: initial.derived.sun_exposure,
+      oral_hygiene: initial.derived.poor_oral_hygiene,
       diet: initial.derived.diet_fruits_vegetables_intake,
-      family_history: initial.derived.family_history_of_cancer ? "Yes" : "No",
-      immune_system: initial.derived.compromised_immune_system ? "Yes" : "No",
-      oral_lesions: initial.derived.oral_lesions ? "Yes" : "No",
-      difficulty_swallowing: initial.derived.difficulty_swallowing ? "Yes" : "No",
-      patches_in_mouth: initial.derived.white_or_red_patches_in_mouth ? "Yes" : "No",
+      family_history: initial.derived.family_history_of_cancer,
+      immune_system: initial.derived.compromised_immune_system,
+      oral_lesions: initial.derived.oral_lesions,
+      unexplained_bleeding: initial.derived.unexplained_bleeding,
+      difficulty_swallowing: initial.derived.difficulty_swallowing,
+      patches_in_mouth: initial.derived.white_red_patches,
     };
   }, [initial]);
 
@@ -112,12 +113,12 @@ export default function StageForm({ initial, onBack }) {
               <strong className="text-[color:var(--text)]">{response.stage}</strong>
             </div>
           </div>
-          <div className="rounded-[12px] border border-[color:var(--border)] bg-[color:var(--surface-soft)] px-4 py-3">
+          {/* <div className="rounded-[12px] border border-[color:var(--border)] bg-[color:var(--surface-soft)] px-4 py-3">
             <div className="flex justify-between items-center text-[0.95rem]">
               <span className="text-[color:var(--text)] font-bold]">Probability</span>
               <strong className="text-[color:var(--text)]">{response.probability != null ? response.probability.toFixed(3) : "N/A"}</strong>
             </div>
-          </div>
+          </div> */}
         </div>
       )}
     </section>
